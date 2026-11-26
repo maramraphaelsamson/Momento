@@ -1,0 +1,6 @@
+{
+  "name": "EventFace AI Photo Matcher",
+  "description": "Momento: AI-powered event photo platform allowing photographers to share events and guests to effortlessly find every photo they appear in.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

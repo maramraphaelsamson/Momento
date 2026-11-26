@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: "Newsreader", "Playfair Display", Georgia, serif;
+    --font-script: "Alex Brush", "Caveat", cursive;
+    --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #FAF9F6;
+    color: #18181B;
+  }
+}
+
+.font-serif-heading {
+  font-family: "Newsreader", "Playfair Display", Georgia, serif;
+}
+
+.font-script-logo {
+  font-family: "Alex Brush", "Caveat", cursive;
+}
+
+.font-sans-body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+/* Warm golden bronze accent */
+.text-warm-amber {
+  color: #B47D49;
+}
+
+.bg-warm-amber {
+  background-color: #B47D49;
+}
+
+.border-warm-amber {
+  border-color: #B47D49;
+}
